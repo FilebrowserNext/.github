@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://filebrowsernext.github.io/filebrowserNEXT/"><img src="https://img.shields.io/badge/Documentation-GitHub_Pages-6366f1?style=flat-square&logo=gitbook&logoColor=white" alt="Documentation"/></a>
-  <a href="https://github.com/FilebrowserNext/filebrowserNEXT/releases/latest"><img src="https://img.shields.io/badge/Release-v3.0.6--next-22c55e?style=flat-square" alt="Latest Release"/></a>
+  <a href="https://github.com/FilebrowserNext/filebrowserNEXT/releases/latest"><img src="https://img.shields.io/badge/Release-v3.0.7--next-22c55e?style=flat-square" alt="Latest Release"/></a>
   <a href="https://github.com/orgs/FilebrowserNext/packages/container/package/filebrowsernext"><img src="https://img.shields.io/badge/Docker-GHCR-0ea5e9?style=flat-square&logo=docker&logoColor=white" alt="Docker"/></a>
   <a href="https://github.com/FilebrowserNext/get"><img src="https://img.shields.io/badge/Installer-get.sh-8b5cf6?style=flat-square" alt="Installer"/></a>
   <a href="https://github.com/FilebrowserNext/homebrew-tap"><img src="https://img.shields.io/badge/Homebrew-Tap-f97316?style=flat-square&logo=homebrew&logoColor=white" alt="Homebrew Tap"/></a>
@@ -47,6 +47,8 @@ File Browser Next lets you manage files directly from your browser — upload, d
 | Two-factor authentication (TOTP) | Yes | No |
 | Passkey authentication (WebAuthn) | Yes | No |
 | Self-hosted captcha (ALTCHA, no Google) | Yes | No (Google reCAPTCHA only) |
+| Scoped long-lived API tokens (UI & CLI) | Yes | No |
+| Native WebDAV (`/dav/`) | Yes | No |
 | Server-side JWT revocation | Yes | No |
 | Session invalidation on permission change | Yes | No |
 | Brute force protection on login | Yes | No |
@@ -66,6 +68,8 @@ Security was the primary motivation for this fork. The original project had seve
 - **Two-factor authentication (TOTP)** — encrypted TOTP secrets with RFC 6238 compatibility
 - **WebAuthn passkeys** — hardware-backed passwordless and phishing-resistant authentication
 - **Self-hosted ALTCHA captcha** — privacy-first proof-of-work protection for login and signup, replacing Google reCAPTCHA: no third-party request, no cookie. Disabled by default and meant for public instances served over HTTPS; leave it off on a private instance reached over plain HTTP
+- **Scoped long-lived API tokens** — create `read`, `write`, or `admin` `fbn_` tokens from Settings → Profile or CLI (`filebrowser tokens ls|create|rm`); only SHA-256 hashes are stored, and API tokens cannot renew into session JWTs, mint tokens, or mutate MFA
+- **Native WebDAV (`/dav/`)** — mount your scoped directory from desktop or mobile clients using Bearer or Basic Auth (with `--baseURL` subpath support, per-user lock isolation, recursive rule enforcement, failed-auth rate limiting, and mandatory API token auth when MFA is enabled)
 - **No server-side token revocation** — logging out did not actually invalidate the JWT ([#5216](https://github.com/filebrowser/filebrowser/issues/5216))
 - **Command injection vulnerability** — shell metacharacters were not filtered ([#5199](https://github.com/filebrowser/filebrowser/issues/5199))
 - **No brute force protection** — the login endpoint had no rate limiting
