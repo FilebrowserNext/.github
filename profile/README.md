@@ -5,7 +5,7 @@
 <h1 align="center" style="margin-top: 4px; margin-bottom: 4px;">FilebrowserNext</h1>
 
 <p align="center" style="margin-top: 0; margin-bottom: 12px;">
-  <b>Building the next generation of free, self-hosted, anti-capitalist file management.</b>
+  <b>Building the next generation of open-source, self-hosted file management.</b>
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
   <a href="https://github.com/FilebrowserNext/get"><img src="https://img.shields.io/badge/Installer-get.sh-8b5cf6?style=flat-square" alt="Installer"/></a>
   <a href="https://github.com/FilebrowserNext/homebrew-tap"><img src="https://img.shields.io/badge/Homebrew-Tap-f97316?style=flat-square&logo=homebrew&logoColor=white" alt="Homebrew Tap"/></a>
   <a href="https://github.com/FilebrowserNext/filebrowserNEXT"><img src="https://img.shields.io/badge/Main_Project-filebrowserNEXT-0ea5e9?style=flat-square&logo=github&logoColor=white" alt="Main Project"/></a>
-  <a href="https://github.com/FilebrowserNext/filebrowserNEXT/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Anti--Capitalist_1.4-22c55e?style=flat-square" alt="License"/></a>
+  <a href="https://github.com/FilebrowserNext/filebrowserNEXT/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-22c55e?style=flat-square" alt="License"/></a>
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 
 ## What We Build
 
-**FilebrowserNext** is a free, anti-capitalist organization dedicated to maintaining and evolving a modern, secure, self-hosted web file manager.
+**FilebrowserNext** is an open-source organization dedicated to maintaining and evolving a modern, secure, self-hosted web file manager.
 
 Our flagship project — **File Browser Next** — is a community-driven continuation of the original File Browser, rebuilt with a focus on security hardening, modern UI, and long-term maintainability.
 
@@ -154,5 +154,5 @@ Open `http://127.0.0.1:8080` (or `http://<your-server-ip>:8080`) — default cre
 ---
 
 <p align="center">
-  <sub>File Browser Next Contributors — Anti-Capitalist Software License 1.4. Original File Browser code by its authors, Apache License 2.0.</sub>
+  <sub>File Browser Next Contributors &amp; File Browser Authors — Apache License 2.0</sub>
 </p>
